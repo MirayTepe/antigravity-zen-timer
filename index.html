@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZenFocus | Aesthetic Pomodoro Timer</title>
+    <meta name="description" content="A calm, aesthetic Pomodoro timer for enhanced productivity. Stay focused with ZenFocus.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <main class="glass-card">
+            <header>
+                <img src="icon.png" alt="Zen Icon" style="width: 80px; height: 80px; margin-bottom: 1rem; filter: drop-shadow(0 0 10px rgba(255,255,255,0.2));">
+                <h1 style="font-weight: 300; letter-spacing: 2px; margin-bottom: 2rem;">ZENFOCUS</h1>
+            </header>
+
+            <nav class="mode-selector">
+                <button class="mode-btn active" id="focusMode">Focus</button>
+                <button class="mode-btn" id="shortBreak">Short Break</button>
+                <button class="mode-btn" id="longBreak">Long Break</button>
+            </nav>
+
+            <div class="timer-display" id="timerDisplay">25:00</div>
+
+            <div class="controls">
+                <button class="btn-primary" id="startBtn">START</button>
+                <button class="btn-secondary" id="resetBtn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+                </button>
+            </div>
+        </main>
+
+        <section class="tasks-container">
+            <h2 style="font-weight: 400; font-size: 1.2rem; margin-bottom: 1rem; opacity: 0.8;">Tasks</h2>
+            <div class="task-input-group">
+                <input type="text" id="taskInput" placeholder="What are you working on?">
+                <button class="btn-secondary" id="addTaskBtn" style="padding: 0.5rem 1rem;">Add</button>
+            </div>
+            <ul class="task-list" id="taskList">
+                <!-- Tasks will appear here -->
+            </ul>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
